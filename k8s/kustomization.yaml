@@ -113,7 +113,12 @@ images:
     # almacén nuevo (Via Llobregat 27) y viaja con la estantería («N G3, 24» → estantería «N G»); sin N es
     # el almacén viejo. El mapa, las estanterías y los movimientos toleran la N.
     # Tag 20261128-skirm728-947e6dc (manifiesto linux/amd64 único).
-    digest: sha256:d7902ca602d714ed3eb913f0a2f1aebf1d9b0b923e85009a30e06e273c8b9a2a
+    # + skirmshop-picqer@53bce09 (SKIRM-759, PR #53): products.stock_on_location_changed entra por
+    # /webhooks/picqer/products y republica picqer.skirmshop.product.moved (se descarta el picking),
+    # así el metafield de ubicación sigue a la caja donde entra el stock —recepción, estiba, traslado
+    # en la app de Picqer— al momento y no al barrido diario.
+    # Tag 20261129-skirm759-53bce09 (manifiesto linux/amd64 único).
+    digest: sha256:a5e0bc27e1f1ef6ecc3abd44e59712ecd5ad823a8bc3ffdb0ee1240026384d80
 
 patches:
   - target: { kind: Deployment, name: app }
