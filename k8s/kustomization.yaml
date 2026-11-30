@@ -118,7 +118,11 @@ images:
     # así el metafield de ubicación sigue a la caja donde entra el stock —recepción, estiba, traslado
     # en la app de Picqer— al momento y no al barrido diario.
     # Tag 20261129-skirm759-53bce09 (manifiesto linux/amd64 único).
-    digest: sha256:a5e0bc27e1f1ef6ecc3abd44e59712ecd5ad823a8bc3ffdb0ee1240026384d80
+    # + skirmshop-picqer@7b99179 (SKIRM-770, PR #54): la primera caja de una estantería del almacén nuevo
+    # («N » + letra) se puede crear aunque la estantería no tenga aún ninguna; el guard anti-typo del
+    # almacén viejo sigue igual. Lo usa el selector de almacén del diálogo Mover del panel.
+    # Tag 20261130-skirm770-7b99179 (manifiesto linux/amd64 único).
+    digest: sha256:fa604726b60854743e95d724c416aade8a945fc09b80a5715434babd8f69ca4b
 
 patches:
   - target: { kind: Deployment, name: app }
