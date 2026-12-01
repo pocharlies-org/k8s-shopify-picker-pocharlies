@@ -125,7 +125,12 @@ images:
     # + skirmshop-picqer@33b78a2 (SKIRM-777, PR #55): tras un movimiento la lista de ubicaciones se relee en el
     # siguiente mapa, así una caja recién creada sale ya en el plano del almacén nuevo (antes hasta 10 min).
     # Tag 20261130-skirm777-33b78a2 (manifiesto linux/amd64 único).
-    digest: sha256:328a8913e7aedd0d0ee8233d301e312045d1780954451448039016860b1ecb44
+    # + skirmshop-picqer@29558de (SKIRM-713, PR #56): publica en el borde de Picqer el stock de Skirmshop NL
+    # (almacén 6796), la fuente que hace vendible en ES lo que NL tiene.
+    # + skirmshop-picqer@8d387fe (SKIRM-776, PR #57): GET /api/warehouse/visits?skus= — las visitas de GA4 de
+    # cada SKU (foto de ga4_data_api, ventanas 30 y 90 días) para la vista «Bajo pedido» del panel.
+    # Tag 20261201-skirm776-8d387fe (manifiesto linux/amd64 único).
+    digest: sha256:a804459b19b1589bd847045dd6b800d5f2348cefeeed23555254f9779ebca93d
 
 patches:
   - target: { kind: Deployment, name: app }
