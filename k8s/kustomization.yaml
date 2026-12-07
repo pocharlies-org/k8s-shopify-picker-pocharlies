@@ -130,7 +130,10 @@ images:
     # + skirmshop-picqer@8d387fe (SKIRM-776, PR #57): GET /api/warehouse/visits?skus= — las visitas de GA4 de
     # cada SKU (foto de ga4_data_api, ventanas 30 y 90 días) para la vista «Bajo pedido» del panel.
     # Tag 20261201-skirm776-8d387fe (manifiesto linux/amd64 único).
-    digest: sha256:a804459b19b1589bd847045dd6b800d5f2348cefeeed23555254f9779ebca93d
+    # + skirmshop-picqer@4b08b56 (SKIRM-827, PR #58): mover un producto con stock reservado en una picklist
+    # abierta ya no se rechaza; Picqer mueve la reserva y la ubicación de picking de la picklist con el stock.
+    # Tag 20261207-skirm827-4b08b56 (manifiesto linux/amd64 único).
+    digest: sha256:c4c0a80ab0e6b81c2628435913d817d4c4f6ad42d63db4488abb40f3db7f1e75
 
 patches:
   - target: { kind: Deployment, name: app }
