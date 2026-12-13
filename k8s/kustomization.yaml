@@ -133,7 +133,10 @@ images:
     # + skirmshop-picqer@4b08b56 (SKIRM-827, PR #58): mover un producto con stock reservado en una picklist
     # abierta ya no se rechaza; Picqer mueve la reserva y la ubicación de picking de la picklist con el stock.
     # Tag 20261207-skirm827-4b08b56 (manifiesto linux/amd64 único).
-    digest: sha256:c4c0a80ab0e6b81c2628435913d817d4c4f6ad42d63db4488abb40f3db7f1e75
+    # + skirmshop-picqer@029c903 (SKIRM-873, PR #59): POST /api/warehouse/move-box acepta fisica=true — el origen
+    # es la caja física entera (todas las ubicaciones con la misma estantería, altura y nombre base; letras A–F =
+    # profundidades de una misma caja) y se vacía cada una en destino, frontal primero. Tag 20261213-skirm873-029c903.
+    digest: sha256:c976bb8f7d52671ff3a4062bacec41bad175dae5f9e32557000ee93fb0d3c2bb
 
 patches:
   - target: { kind: Deployment, name: app }
