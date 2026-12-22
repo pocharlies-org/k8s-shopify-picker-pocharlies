@@ -188,6 +188,9 @@ patches:
                   - name: synapse-credentials
                     mountPath: /etc/synapse/credentials
                     readOnly: true
+            # INFRA-1897: ese hostPath solo existe en el nodo edge (sauvage); en otro, el pod no arranca.
+            nodeSelector:
+              role: edge
             volumes:
               - name: synapse-credentials
                 hostPath:
