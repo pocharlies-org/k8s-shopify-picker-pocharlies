@@ -138,7 +138,9 @@ images:
     # profundidades de una misma caja) y se vacía cada una en destino, frontal primero. Tag 20261213-skirm873-029c903.
     # + skirmshop-picqer@a0569d3 (SKIRM-990, PR #60): GET /api/warehouse/product añade total, reservadas y libres
     # de Picqer para la línea de reservas de Ubicaciones. Tag 20261228-skirm990-a0569d3 (manifiesto linux/amd64).
-    digest: sha256:212464665d4e16d5dc7d43189a8d5829642ac2536ac0cc384d4e6bb846a7815d
+    # + skirmshop-picqer@eeaeddf (SC-8924, PR #61): un movimiento envía el move-stock una sola vez; solo se
+    # reenvía tras un 429 o una conexión que no se abrió. Tag 20261228-sc8924-eeaeddf (manifiesto linux/amd64).
+    digest: sha256:0ffdab5eb2924321ae910653dbb7f2522da517890667ad861295f1b2e8d9f0c0
 
 patches:
   - target: { kind: Deployment, name: app }
