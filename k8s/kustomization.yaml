@@ -136,7 +136,9 @@ images:
     # + skirmshop-picqer@029c903 (SKIRM-873, PR #59): POST /api/warehouse/move-box acepta fisica=true — el origen
     # es la caja física entera (todas las ubicaciones con la misma estantería, altura y nombre base; letras A–F =
     # profundidades de una misma caja) y se vacía cada una en destino, frontal primero. Tag 20261213-skirm873-029c903.
-    digest: sha256:c976bb8f7d52671ff3a4062bacec41bad175dae5f9e32557000ee93fb0d3c2bb
+    # + skirmshop-picqer@a0569d3 (SKIRM-990, PR #60): GET /api/warehouse/product añade total, reservadas y libres
+    # de Picqer para la línea de reservas de Ubicaciones. Tag 20261228-skirm990-a0569d3 (manifiesto linux/amd64).
+    digest: sha256:212464665d4e16d5dc7d43189a8d5829642ac2536ac0cc384d4e6bb846a7815d
 
 patches:
   - target: { kind: Deployment, name: app }
